@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>AdapterDetails</key>
+		<dict/>
+		<key>Amperage</key>
+		<integer>-1500</integer>
+		<key>CurrentCapacity</key>
+		<integer>64</integer>
+		<key>ExternalConnected</key>
+		<false/>
+		<key>FullyCharged</key>
+		<false/>
+		<key>IsCharging</key>
+		<false/>
+		<key>MaxCapacity</key>
+		<integer>100</integer>
+		<key>PowerTelemetryData</key>
+		<dict>
+			<key>SystemPowerIn</key>
+			<integer>0</integer>
+		</dict>
+	</dict>
+</array>
+</plist>

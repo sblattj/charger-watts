@@ -1,0 +1,7 @@
+140W
+---
+Charger: 140W USB-C Power Adapter
+Rated: 140 W
+Agreed: 28.0 V x 4.99 A
+Live draw: 133.1 W
+Battery: charging, 79%

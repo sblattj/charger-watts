@@ -1,0 +1,6 @@
+60W
+---
+Rated: 60 W
+Agreed: 20.0 V x 3.00 A
+Live draw: not reported
+Battery: charging, 50%

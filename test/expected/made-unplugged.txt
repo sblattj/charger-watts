@@ -1,0 +1,4 @@
+batt
+---
+No charger connected
+Battery: on battery, 64%

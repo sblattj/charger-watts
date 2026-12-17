@@ -1,0 +1,3 @@
+AC
+---
+No battery in this Mac, so macOS has no charger data

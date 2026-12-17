@@ -1,0 +1,7 @@
+30W
+---
+Charger: 30W USB-C Power Adapter
+Rated: 30 W
+Agreed: 20.0 V x 1.50 A
+Live draw: 28.9 W
+Battery: charging, 50%

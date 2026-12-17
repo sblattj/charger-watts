@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>AdapterDetails</key>
+		<dict>
+			<key>AdapterVoltage</key>
+			<integer>28000</integer>
+			<key>Current</key>
+			<integer>4990</integer>
+			<key>Name</key>
+			<string>140W USB-C Power Adapter</string>
+			<key>Watts</key>
+			<integer>140</integer>
+		</dict>
+		<key>Amperage</key>
+		<integer>0</integer>
+		<key>CurrentCapacity</key>
+		<integer>100</integer>
+		<key>ExternalConnected</key>
+		<true/>
+		<key>FullyCharged</key>
+		<true/>
+		<key>IsCharging</key>
+		<false/>
+		<key>MaxCapacity</key>
+		<integer>100</integer>
+		<key>PowerTelemetryData</key>
+		<dict>
+			<key>SystemPowerIn</key>
+			<integer>18200</integer>
+		</dict>
+	</dict>
+</array>
+</plist>

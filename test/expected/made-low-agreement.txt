@@ -1,0 +1,7 @@
+60W
+---
+Charger: 140W USB-C Power Adapter
+Rated: 60 W (charger says 140 W; cable, port or Mac may limit it)
+Agreed: 20.0 V x 3.00 A
+Live draw: 41.0 W
+Battery: charging, 55%

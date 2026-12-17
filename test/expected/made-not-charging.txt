@@ -1,0 +1,7 @@
+96W
+---
+Charger: 96W USB-C Power Adapter
+Rated: 96 W
+Agreed: 20.0 V x 4.80 A
+Live draw: 21.0 W
+Battery: not charging, 80%
