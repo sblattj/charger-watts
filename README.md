@@ -79,7 +79,7 @@ The samples in `test/samples` hold only the keys the code reads, plus `Amperage`
 ./test/run.sh
 ```
 
-runs every sample through the script, and through the app as well once it's built. Both must print the same text.
+runs every sample through the script, and through the app as well once it's built. Both must print the same text. It also checks that the built app is stripped of local symbols and that its signature verifies.
 
 ## Other tools
 

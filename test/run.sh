@@ -55,6 +55,20 @@ check idle-drop "$(at made-not-charging 80)" "$(at made-not-charging 70)"
 gap=600
 check weak-after-sleep "$(at $w 50)" "$(at $w 47)"
 
+# The built app is stripped of local symbols and its signature still holds
+if [ -x "$bin" ]; then
+  if syms=$(nm -U "$bin") && ! grep -q ' [a-z] ' <<<"$syms"; then
+    echo "PASS app stripped"
+  else
+    echo "FAIL app stripped (local symbols left, or nm could not read it; see app/build.sh)"; fails=$((fails + 1))
+  fi
+  if codesign --verify --strict "build/Charger Watts.app"; then
+    echo "PASS app signature"
+  else
+    echo "FAIL app signature"; fails=$((fails + 1))
+  fi
+fi
+
 [ -x "$bin" ] || echo "SKIP app (run app/build.sh first)"
 echo "$fails failed"
 [ "$fails" -eq 0 ]
